@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="第 1 页" id="mQlwPwi_lLs5lAx8L2pR">
+    <mxGraphModel dx="722" dy="871" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QtHU6NGew-a-aYa5pnCO-1" parent="1" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#5D7F99;strokeColor=#D0CEE2;fontColor=#1A1A1A;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;APP&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="80" x="100" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="QtHU6NGew-a-aYa5pnCO-4" edge="1" parent="1" source="QtHU6NGew-a-aYa5pnCO-1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;fontSize=12;startSize=8;endSize=8;labelBackgroundColor=none;fontColor=default;strokeColor=#736CA8;" target="QtHU6NGew-a-aYa5pnCO-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QtHU6NGew-a-aYa5pnCO-6" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#5D7F99;strokeColor=#D0CEE2;fontColor=#1A1A1A;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;云端后台&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="120" x="580" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="QtHU6NGew-a-aYa5pnCO-7" edge="1" parent="1" source="QtHU6NGew-a-aYa5pnCO-1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.017;entryY=0.357;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;startSize=8;endSize=8;exitX=1;exitY=0.75;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;strokeColor=#736CA8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="202" y="114.99905222253813" as="sourcePoint" />
+            <mxPoint x="584.04" y="114.99000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QtHU6NGew-a-aYa5pnCO-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;labelBackgroundColor=none;fontColor=#1A1A1A;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;手机APP扫码get请求：&lt;br&gt;通过&lt;span style=&quot;font-family: Calibri;&quot;&gt;value=&lt;/span&gt;&lt;span style=&quot;font-family: Calibri;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 0);&quot;&gt;C1773193765347&lt;/span&gt;关键字查询&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="200" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="QtHU6NGew-a-aYa5pnCO-13" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;labelBackgroundColor=none;fontColor=default;strokeColor=#736CA8;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="590" y="200" as="sourcePoint" />
+            <mxPoint x="180" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QtHU6NGew-a-aYa5pnCO-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;labelBackgroundColor=none;fontColor=#1A1A1A;" value="&lt;span style=&quot;font-family: 宋体;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;扫码返回包返回信息：&lt;/font&gt;&lt;/span&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;font-family: 宋体;&quot;&gt;包括&lt;/span&gt;&lt;span style=&quot;font-family: 宋体; background: rgb(255, 255, 0);&quot;&gt;&lt;font face=&quot;Calibri&quot;&gt;&quot;device_id&quot;&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;font-family: 宋体;&quot;&gt;、&lt;/span&gt;&lt;span style=&quot;font-family: 宋体; background: rgb(255, 255, 0);&quot;&gt;&lt;font face=&quot;Calibri&quot;&gt;&quot;owner&quot;&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;font-family: 宋体;&quot;&gt;、&lt;/span&gt;&lt;span style=&quot;font-family: 宋体; background: rgb(255, 255, 0);&quot;&gt;&lt;font face=&quot;Calibri&quot;&gt;&quot;data_id&quot;&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;font-family: 宋体;&quot;&gt;&lt;font face=&quot;宋体&quot;&gt;、&lt;/font&gt;&lt;font face=&quot;Calibri&quot;&gt;&quot;&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;font-family: 宋体; background: rgb(255, 255, 0);&quot;&gt;&lt;font face=&quot;Calibri&quot;&gt;name&quot;&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;font-family: 宋体;&quot;&gt;、&lt;/span&gt;&lt;span style=&quot;font-family: 宋体; background: rgb(255, 255, 0);&quot;&gt;&lt;font face=&quot;Calibri&quot;&gt;&quot;car_model&quot;&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;font-family: 宋体;&quot;&gt;等等&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="480" x="190" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="QtHU6NGew-a-aYa5pnCO-15" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.017;entryY=0.357;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;startSize=8;endSize=8;exitX=1;exitY=0.75;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;strokeColor=#736CA8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="283.01" as="sourcePoint" />
+            <mxPoint x="594.04" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QtHU6NGew-a-aYa5pnCO-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;labelBackgroundColor=none;fontColor=#1A1A1A;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;绑定请求包：&lt;br&gt;通过&lt;span style=&quot;font-family: 宋体; background: rgb(255, 255, 0);&quot;&gt;&lt;font face=&quot;Calibri&quot;&gt;&quot;device_id&quot;&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;font-family: 宋体;&quot;&gt;、&lt;/span&gt;&lt;span style=&quot;font-family: 宋体; background: rgb(255, 255, 0);&quot;&gt;&lt;font face=&quot;Calibri&quot;&gt;&quot;owner&quot;&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;font-family: 宋体;&quot;&gt;、&lt;/span&gt;&lt;span style=&quot;font-family: 宋体; background: rgb(255, 255, 0);&quot;&gt;&lt;font face=&quot;Calibri&quot;&gt;&quot;data_id&quot;&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;font-family: 宋体;&quot;&gt;、&lt;/span&gt;&lt;span style=&quot;font-family: 宋体; background: rgb(255, 255, 0);&quot;&gt;&lt;font face=&quot;Calibri&quot;&gt;&quot;name&quot;&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;font-family: 宋体;&quot;&gt;、&lt;/span&gt;&lt;span style=&quot;font-family: 宋体; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;&quot;&gt;&lt;font face=&quot;Calibri&quot; style=&quot;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 0);&quot;&gt;&quot;car_model&quot;&lt;/span&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;字段绑定车辆&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="470" x="190" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="QtHU6NGew-a-aYa5pnCO-18" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;labelBackgroundColor=none;fontColor=default;strokeColor=#736CA8;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="360" />
+            </Array>
+            <mxPoint x="600" y="360" as="sourcePoint" />
+            <mxPoint x="190" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QtHU6NGew-a-aYa5pnCO-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;labelBackgroundColor=none;fontColor=#1A1A1A;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;绑定返回包：&lt;br&gt;200，绑定成功。&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="430" x="200" y="320" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
